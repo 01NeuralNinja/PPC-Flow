@@ -1,0 +1,17 @@
+name: ppcflow
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - curl
+  - pip
+  - pip:
+      - torch==2.7.0
+      - torchvision==0.22.0
+      - numpy==2.2.6
+      - pillow==10.2.0
+      - kaggle
+      - lpips==0.1.4
+      - pytorch-ignite==0.5.4
+      - scikit-image==0.25.2
+      - scipy

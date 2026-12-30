@@ -1,0 +1,9 @@
+/data/
+/model/
+/results/
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+.ruff_cache/
+.DS_Store
